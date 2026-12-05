@@ -1,0 +1,27 @@
+/* My First CSS Design */
+
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 40px;
+}
+
+h1 {
+    color: #2563eb;
+    font-size: 36px;
+}
+
+h2 {
+    color: #16a34a;
+}
+
+p {
+    color: #333333;
+    font-size: 18px;
+}
+
+ul {
+    display: inline-block;
+    text-align: left;
+}
